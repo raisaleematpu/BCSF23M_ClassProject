@@ -11,6 +11,9 @@ public class Player : MonoBehaviour
     {
         Debug.Log("On Awake");
 
+        float value = PlayerPrefs.GetFloat("playerSpeed", 10);
+        PlayerPrefs.SetFloat("playerSpeed", value);
+
         //gameObject
         //transform
 
